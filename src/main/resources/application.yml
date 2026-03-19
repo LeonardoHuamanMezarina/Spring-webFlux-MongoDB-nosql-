@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ms-spring-webflux-nosql
+  data:
+    mongodb:
+      database: 14_leonardo_huaman
+      uri: mongodb+srv://leonardohuamanmezarina_db_user:pmMVPEvsEMcGhPYa@13leonardohuaman.acyalm3.mongodb.net/?appName=13LeonardoHuaman
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
